@@ -1,0 +1,14 @@
+# Build/asset generation artifacts (not needed at runtime)
+assets/raw/
+assets/portfolio/
+*.py
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel
+.vercel
+node_modules/
